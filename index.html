@@ -18,5 +18,35 @@
                 </button>
         </nav>
     </header>
+
+    <main>
+        <section id="search-screen">
+            <h1>Qazaqstralis Movies</h1>
+            <form id="search-form">
+                <input type="text" id="search-input" placeholder="Поиск фильма по названию">
+            </form>
+            <div id="search-results">
+
+            </div>
+        </section>
+
+        <section id="movies-screen" class="hidden">
+            <div class="table-container">
+                <div class="table-header">
+                    <p>Мои фильмы</p>
+                        <span id="total-movies-text">Всего: 0</span>
+                </div>
+                <table>
+                    <thead>
+                    <tr id="table-head-row">
+                    </tr>
+                    </thead>
+                    <tbody id="movies-tbody">
+
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
 </body>
 </html>

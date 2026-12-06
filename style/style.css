@@ -19,21 +19,48 @@ header button {
     color: inherit;
     cursor: pointer;
     font-size: 16px;
+    padding-bottom: 8px;
 }
 
 #home-btn {
-    font-weight: bold;
+    font-weight: 600;
     font-size: 18px;
 }
 
 #movies-count {
     margin-left: 6px;
     font-weight: bold;
-    font-size: 18px;
+    font-size: 16px;
     color: #9aa0a6;
 }
 
-#movies-count:active {
+#my-movies-btn.active {
     color: #8ab4f8;
     border-bottom: 2px solid #8ab4f8;
 }
+
+.hidden {
+    display: none;
+}
+
+#search-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 80px;
+}
+
+#search-screen h1 {
+    font-size: 48px;
+}
+
+#search-input {
+    background-color: #ffffff;
+    color: #202124;
+    padding: 14px 24px;
+    width: 560px;
+    max-width: 90vw;
+    border: none;
+    border-radius: 24px;
+}
+
